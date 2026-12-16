@@ -1,10 +1,47 @@
 # FALLOUT: Rose City
 
+![Fallout: Rose City](images/rosecity.jpg)
+
+**[Download 0.1.1 alpha](https://github.com/KnightMagnus/FALLOUT-RoseCity/releases/download/v0.1.1-alpha/RoseCity-0.1.1-alpha.zip)** · [all releases](../../releases)
+
 A Fallout 4 mod set in Portland, Oregon and the towns around it. New worldspace, a main quest in three acts
 with six endings, about 75 side quests, three radio stations.
 
-**Version 0.1 alpha.** Early build. Expect floating props, rough distant terrain and quests that jam. Every line
+**Version 0.1.1 alpha.** Early build. Expect floating props, rough distant terrain and quests that jam. Every line
 of dialogue is subtitled over silent placeholder audio. NPCs mostly stand at their posts.
+
+## What's in it
+
+**The map.** Portland and its edges, built from real elevation and street data: downtown and the Pearl, the West
+Hills and Forest Park, both banks of the Willamette, the east side out to Gresham and Troutdale, North Portland and
+St Johns, Vancouver across the Columbia, Sauvie Island, Lake Oswego, and Oregon City at Willamette Falls. Mount Hood
+on the skyline. About 120 places to find on the Pip-Boy map.
+
+**Landmarks.** Pittock Mansion, Powell's City of Books, OMSI and the USS Blueback, Big Pink, the Hollywood Theatre,
+Lone Fir Cemetery, the Witch's Castle, the Oregon Zoo, the Rose Test Garden, the Oaks Park roller rink, the Memorial
+Coliseum, the Steel and Hawthorne bridges, the White Stag sign, Paul Bunyan in Kenton, PDX.
+
+**Story.** You start in Vault 503 under the zoo, with a questionnaire, a missing friend and a crate to deliver. The
+main quest runs in three acts and ends six ways, depending on who you back.
+
+**Factions.** The Rose Accord up in the West Hills. The Co-op at Powell's. The Bridgeburners, who toll the river
+crossings. The Ghoul Quarter. The Brotherhood of Steel. The Children of the Loowit. The Eastside Compact. The Fort
+Vancouver Republic. The NCR's Oregon Volunteers. Some others you'll have to find.
+
+**Side content.** About 75 side quests, repeatable jobs for six factions, five companions, about 30 interiors
+including several vaults, traders in the hubs, roadside caravans, hostiles between towns and loot inside and out.
+
+**Radio.** Radio Rosewood 92.7 (crooners and strings), Jumptown Radio 96.3 (swing and jump blues), KRSE 101.9 (rock
+and roll). Music only. Track credits in [RADIO_CREDITS.md](RADIO_CREDITS.md).
+
+## Changes
+
+**0.1.1**
+- Traders added. Hub folks and roadside caravans barter.
+- More hostiles between towns. Stash where they camp. Some bands fight each other.
+- Loot everywhere, inside and out.
+
+**0.1** First alpha.
 
 ## Needs
 
@@ -13,7 +50,7 @@ of dialogue is subtitled over silent placeholder audio. NPCs mostly stand at the
 
 ## Install
 
-1. Download `RoseCity-0.1-alpha.zip` from [Releases](../../releases).
+1. Download `RoseCity-0.1.1-alpha.zip` from [Releases](../../releases).
 2. Copy what is inside its `Data` folder into `Fallout 4\Data`.
 3. Enable the plugins in this order: `RoseCity.esp`, `RoseCity_Slice.esp`, `RoseCity_Radio.esp`.
 4. Optional: the `Optional - main menu` folder replaces the main menu video and music. Back up the two vanilla
@@ -203,7 +240,7 @@ slot of `RoseCity.esp`: 01 if it is the first plugin after `Fallout4.esm`, 02 wi
 - Set view distance sliders to max, or distant hills pop.
 - No voice acting. Subtitles on.
 - Most outdoor NPCs do not walk around yet.
-- No traders, caravans or random encounters yet, and little loot.
+- Caravans camp by the road; they do not travel yet.
 - If the SPECIAL menu at the start leaves you stuck, see "If you are stuck" above.
 
 ## Credits
