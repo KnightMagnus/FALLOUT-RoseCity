@@ -76,7 +76,7 @@ the next, except The Sleeper, where the last six are the endings.
 
 | Quest | ID | Stages |
 |---|---|---|
-| Control Group | `RC_MQ01` | 10 12 15 20 30 35 40 42 50 60 62 90 100 |
+| Control Group | `RC_MQ01` | 10 12 13 15 20 30 35 40 42 50 60 62 90 100 |
 | Welcome to Rose City | `RC_MQ02` | 10 20 25 30 35 40 42 47 60 70 80 100 |
 | The Long Way Down | `RC_MQ03` | 10 20 25 30 40 45 50 60 100 |
 | Pay the Span | `RC_MQ04` | 10 20 30 35 40 50 55 80 100 |
@@ -203,6 +203,8 @@ slot of `RoseCity.esp`: 01 if it is the first plugin after `Fallout4.esm`, 02 wi
 - Set view distance sliders to max, or distant hills pop.
 - No voice acting. Subtitles on.
 - Most outdoor NPCs do not walk around yet.
+- No traders, caravans or random encounters yet, and little loot.
+- If the SPECIAL menu at the start leaves you stuck, see "If you are stuck" above.
 
 ## Credits
 
