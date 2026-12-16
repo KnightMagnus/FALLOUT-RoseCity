@@ -2,12 +2,12 @@
 
 ![Fallout: Rose City](images/rosecity.jpg)
 
-**[Download 0.1.2 alpha](https://github.com/KnightMagnus/FALLOUT-RoseCity/releases/download/v0.1.2-alpha/RoseCity-0.1.2-alpha.zip)** · [all releases](../../releases)
+**[Download 0.1.3 alpha](https://github.com/KnightMagnus/FALLOUT-RoseCity/releases/download/v0.1.3-alpha/RoseCity-0.1.3-alpha.zip)** · [all releases](../../releases)
 
 A Fallout 4 mod set in Portland, Oregon and the towns around it. New worldspace, a main quest in three acts
 with six endings, about 75 side quests, three radio stations.
 
-**Version 0.1.2 alpha.** Early build. Expect floating props, rough distant terrain and quests that jam. Every line
+**Version 0.1.3 alpha.** Early build. Expect floating props, rough distant terrain and quests that jam. Every line
 of dialogue is subtitled over silent placeholder audio. NPCs mostly stand at their posts.
 
 ## What's in it
@@ -36,9 +36,15 @@ and roll). Music only. Track credits in [RADIO_CREDITS.md](RADIO_CREDITS.md).
 
 ## Changes
 
+**0.1.3**
+- Workbenches in the hubs.
+- More hostiles patrol. Beasts roam.
+- Caravans walk a stretch of road by their camp.
+- Overseer gives a baton at the start.
+
 **0.1.2**
 - Random encounters on the road. Sometimes two packs fighting.
-- Caravans move camp each day. Camps have fire, bedroll, workbench.
+- Caravan camps have fire, bedroll, workbench.
 - Harder further from the vault. Bands have bosses.
 - New enemies: gunners, dogs, radscorpions, bloodbugs, roaches, deathclaws far out.
 - Bodies with loot near some bands.
@@ -57,7 +63,7 @@ and roll). Music only. Track credits in [RADIO_CREDITS.md](RADIO_CREDITS.md).
 
 ## Install
 
-1. Download `RoseCity-0.1.2-alpha.zip` from [Releases](../../releases).
+1. Download `RoseCity-0.1.3-alpha.zip` from [Releases](../../releases).
 2. Copy what is inside its `Data` folder into `Fallout 4\Data`.
 3. Enable the plugins in this order: `RoseCity.esp`, `RoseCity_Slice.esp`, `RoseCity_Radio.esp`.
 4. Optional: the `Optional - main menu` folder replaces the main menu video and music. Back up the two vanilla
@@ -247,7 +253,7 @@ slot of `RoseCity.esp`: 01 if it is the first plugin after `Fallout4.esm`, 02 wi
 - Set view distance sliders to max, or distant hills pop.
 - No voice acting. Subtitles on.
 - Most outdoor NPCs do not walk around yet.
-- Caravans jump between camps while you are away; they do not walk the road.
+- Caravans walk a loop near their camp, not town to town.
 - Travel encounters off: `setstage RC_SliceWorld 90`. On: `91`. Force one: `20`.
 - If the SPECIAL menu at the start leaves you stuck, see "If you are stuck" above.
 
