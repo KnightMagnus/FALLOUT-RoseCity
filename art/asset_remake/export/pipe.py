@@ -20,6 +20,25 @@ TEXCONV = os.path.join(ROOT, 'tools', 'xEdit', 'Edit Scripts', 'Texconvx64.exe')
 HK = 69.99125
 CUBE = 'shared/cubemaps/outsideoldtownreflectcube_e.dds'
 T0 = time.time()
+def env_type(path, scale=1.0):
+    """Surfaces with the reflection flag (Shader_Flags_1 & 0x80) must be shader type 1 and carry 6 more bytes (env scale, two bools).
+    Left as type 0 the game reads past the end of the material and crashes on load."""
+    d = open(path, 'rb').read(); o = d.index(b'\n') + 1; nb = struct.unpack_from('<I', d, o + 9)[0]; o += 17
+    for _ in range(4): o += 1 + d[o]
+    nt = struct.unpack_from('<H', d, o)[0]; o += 2; T = []
+    for _ in range(nt): k = struct.unpack_from('<I', d, o)[0]; T.append(d[o + 4:o + 4 + k]); o += 4 + k
+    bt = struct.unpack_from('<%dH' % nb, d, o); so = o + 2 * nb; sz = list(struct.unpack_from('<%dI' % nb, d, so)); e = q = so + 4 * nb; ns = struct.unpack_from('<I', d, q)[0]; q += 8
+    for _ in range(ns): q += 4 + struct.unpack_from('<I', d, q)[0]
+    q += 4 + 4 * struct.unpack_from('<I', d, q)[0]; mid = d[e:q]; out = []
+    for i in range(nb):
+        b = d[q:q + sz[i]]; q += sz[i]
+        if T[bt[i]] == b'BSLightingShaderProperty':
+            x = 4 * struct.unpack_from('<I', b, 8)[0]
+            if struct.unpack_from('<I', b)[0] == 0 and struct.unpack_from('<I', b, 16 + x)[0] & 0x80:
+                assert len(b) == 140 + x; b = struct.pack('<I', 1) + b[4:] + struct.pack('<f2B', scale, 0, 0); sz[i] += 6
+        out.append(b)
+    open(path, 'wb').write(d[:so] + struct.pack('<%dI' % nb, *sz) + mid + b''.join(out) + d[q:])
+
 def game_props(blob):
     """Base-game files key a compressed mesh's material table 0xF601; the packer writes 0xF100 (mass properties),
     so the game reads the table as the wrong kind of object and can crash. Polytopes hold mass data and stay as they are."""
@@ -398,7 +417,7 @@ def write_nif(rel, parts, collision=None, root='BSFadeNode'):
         ps = bhkPhysicsSystem.New(file=nif, data=game_props(pack_shapes([cs])), parent=co); co.properties.dataID = ps.id; co.properties.bodyID = 0; co.write_properties()
         BSXFlags.New(nif, name='BSX', flags=130, parent=r)
     if root == 'NiNode': nif.rootNode.flags = 14
-    nif.save(); return dict(nif='Meshes\\RoseCity\\' + rel.replace('/', '\\') + '.nif', tris=nt, verts=nv, shapes=ns, coll=hk)
+    nif.save(); env_type(path, max([p.get('env_scale', .8) for p in parts if p.get('env')] + [.35])); return dict(nif='Meshes\\RoseCity\\' + rel.replace('/', '\\') + '.nif', tris=nt, verts=nv, shapes=ns, coll=hk)
 
 
 # ---------------------------------------------------------------- collision hulls
