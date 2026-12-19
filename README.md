@@ -2,12 +2,12 @@
 
 ![Fallout: Rose City](images/rosecity.jpg)
 
-**[Download 0.1.3 alpha](https://github.com/KnightMagnus/FALLOUT-RoseCity/releases/download/v0.1.3-alpha/RoseCity-0.1.3-alpha.zip)** · [all releases](../../releases)
+**[Download 0.2 alpha](https://github.com/KnightMagnus/FALLOUT-RoseCity/releases/download/v0.2-alpha/RoseCity-0.2-alpha.zip)** · [all releases](../../releases)
 
 A Fallout 4 mod set in Portland, Oregon and the towns around it. New worldspace, a main quest in three acts
 with six endings, about 75 side quests, three radio stations.
 
-**Version 0.1.3 alpha.** Early build. Expect floating props, rough distant terrain and quests that jam. Every line
+**Version 0.2 alpha.** Early build. Expect floating props, rough distant terrain and quests that jam. Every line
 of dialogue is subtitled over silent placeholder audio. NPCs mostly stand at their posts.
 
 ## What's in it
@@ -18,8 +18,8 @@ St Johns, Vancouver across the Columbia, Sauvie Island, Lake Oswego, and Oregon 
 on the skyline. About 120 places to find on the Pip-Boy map.
 
 **Landmarks.** Pittock Mansion, Powell's City of Books, OMSI and the USS Blueback, Big Pink, the Hollywood Theatre,
-Lone Fir Cemetery, the Witch's Castle, the Oregon Zoo, the Rose Test Garden, the Oaks Park roller rink, the Memorial
-Coliseum, the Steel and Hawthorne bridges, the White Stag sign, Paul Bunyan in Kenton, PDX.
+Lone Fir Cemetery, the Witch's Castle, the Oregon Zoo, the Rose Test Garden, the Oaks Park roller rink, the Anchorage
+Reclamation Coliseum, the Lloyd Center mall, the Steel and Hawthorne bridges, the White Stag sign, Paul Bunyan in Kenton, PDX.
 
 **Story.** You start in Vault 503 under the zoo, with a questionnaire, a missing friend and a crate to deliver. The
 main quest runs in three acts and ends six ways, depending on who you back.
@@ -35,6 +35,16 @@ including several vaults, traders in the hubs, roadside caravans, hostiles betwe
 and roll). Music only. Track credits in [RADIO_CREDITS.md](RADIO_CREDITS.md).
 
 ## Changes
+
+**0.2**
+- New models: Mount Hood and Mount St. Helens, Big Pink with a mooring mast, the Vigilant (now docked to it), the USS
+  Portland, the St Johns, Steel, Hawthorne and Fremont bridges, Portlandia, Paul Bunyan, the White Stag, Powell's, Union
+  Station and Go By Train signs, the Rose Garden Arena, the aerial tram, MAX cars, the Weather Machine, murals.
+- Lloyd Center is a real mall now. The way in is up the rubble at its collapsed north-east corner.
+- The Memorial Coliseum is the Anchorage Reclamation Coliseum, open to the sky.
+- Voodoo Rad Doughnut has its own building and pink boxes. Factions fly banners.
+- Inner east side spread out. Lone Fir Cemetery fills two blocks with graves and firs. Alberta Street marker removed.
+- Distant scenery rebuilt to match.
 
 **0.1.3**
 - Workbenches in the hubs.
@@ -63,7 +73,7 @@ and roll). Music only. Track credits in [RADIO_CREDITS.md](RADIO_CREDITS.md).
 
 ## Install
 
-1. Download `RoseCity-0.1.3-alpha.zip` from [Releases](../../releases).
+1. Download `RoseCity-0.2-alpha.zip` from [Releases](../../releases).
 2. Copy what is inside its `Data` folder into `Fallout 4\Data`.
 3. Enable the plugins in this order: `RoseCity.esp`, `RoseCity_Slice.esp`, `RoseCity_Radio.esp`.
 4. Optional: the `Optional - main menu` folder replaces the main menu video and music. Back up the two vanilla
@@ -212,7 +222,7 @@ the next, except The Sleeper, where the last six are the endings.
 | Taking Root | `RC_SQ_TakingRoot` | 10 20 90 |
 | Tall, Dark and Hairy | `RC_SQ_TallDarkHairy` | 10 15 20 30 31 32 90 |
 | Term Limits | `RC_SQ_TermLimits` | 10 11 12 15 20 25 30 40 90 |
-| The Glass Box | `RC_SQ_GlassBox` | 10 20 30 50 60 61 90 |
+| Reclamation | `RC_SQ_GlassBox` | 10 20 30 50 60 61 90 |
 | The Maid of Coe Circle | `RC_SQ_Gilding` | 10 30 31 32 40 90 |
 | The Queen's Float | `RC_SQ_QueensFloat` | 10 20 25 30 31 32 90 |
 | The Scholar's Rock | `RC_SQ_ScholarsRock` | 10 20 30 40 90 |
@@ -249,6 +259,8 @@ slot of `RoseCity.esp`: 01 if it is the first plugin after `Fallout4.esm`, 02 wi
 
 ## Known issues
 
+- The new buildings have new collision that has had no play time yet. If you get stuck, `tcl`.
+- The deck of the USS Portland is walked on slightly above where it looks.
 - Distant terrain changes need a full game restart to show, not a reload.
 - Set view distance sliders to max, or distant hills pop.
 - No voice acting. Subtitles on.
@@ -259,11 +271,15 @@ slot of `RoseCity.esp`: 01 if it is the first plugin after `Fallout4.esm`, 02 wi
 
 ## Credits
 
-- Fallout 4 and its assets: Bethesda Game Studios. This mod ships none of the base game's files.
+- Fallout 4 and its assets: Bethesda Game Studios. This mod ships none of the base game's
+  files as they are. The Vigilant, Portlandia and Paul Bunyan are built from reworked base-game parts.
 - Terrain from USGS 3DEP elevation data. Streets, rail and shoreline from OpenStreetMap contributors (ODbL).
 - Trees: Fallout Coniferous Revival by Silverfox600; Boston Natural Surroundings (tree models credited to
   Impulseman45); Some Trees by El Ha, with trees by Tookiejones and from Commonwealth Conifers Redux.
 - Diners, greenhouses and some clutter: Static Objects and Buildings by Lonnie667, placed unmodified.
+- Mountain shapes: Terrarium elevation tiles (AWS open data). White Stag lettering: Yellowtail font, Apache License 2.0.
 - Radio music: see [RADIO_CREDITS.md](RADIO_CREDITS.md).
+
+The scripts that made the 0.2 models are in [art/asset_remake](art/asset_remake).
 
 Not affiliated with Bethesda Softworks or ZeniMax.
