@@ -20,6 +20,13 @@ TEXCONV = os.path.join(ROOT, 'tools', 'xEdit', 'Edit Scripts', 'Texconvx64.exe')
 HK = 69.99125
 CUBE = 'shared/cubemaps/outsideoldtownreflectcube_e.dds'
 T0 = time.time()
+def game_props(blob):
+    """Base-game files key a compressed mesh's material table 0xF601; the packer writes 0xF100 (mass properties),
+    so the game reads the table as the wrong kind of object and can crash. Polytopes hold mass data and stay as they are."""
+    if b'hknpBSMaterialProperties' not in blob or b'hknpCompressedMeshShape\0' not in blob: return blob
+    bad, good = b'\x01\0\0\0\x01\0\0\x80' + bytes(8) + b'\x00\xf1\0\0', b'\x01\0\0\0\x01\0\0\x80' + bytes(8) + b'\x01\xf6\0\0'
+    assert blob.count(bad) == 1, blob.count(bad); return blob.replace(bad, good)
+
 def log(*a): print('[%5.0fs]' % (time.time() - T0), *a, flush=True)
 
 
@@ -385,10 +392,10 @@ def write_nif(rel, parts, collision=None, root='BSFadeNode'):
                 ap.flags, ap.threshold = (0x12ED, 0) if p['alpha'] == 'blend' else (0x12EC, 128); sh.save_alpha_property()
     if collision:
         (cv, cf, one), mat = collision; hk = len(cf); r = nif.rootNode; st = 'polytope' if one else 'compressed_mesh'
-        co = r.add_collision(None, flags=0, collision_type=PynBufferTypes.bhkNPCollisionObjectBufType, body_id=0)
+        co = r.add_collision(None, flags=0x80, collision_type=PynBufferTypes.bhkNPCollisionObjectBufType, body_id=0)
         cs = CollisionShape(shape_type=st, name='c', transform=None, verts=f(np.asarray(cv) * U / HK), faces=[list(map(int, t)) for t in cf], convex_radius=.01 if one else 0.0,
                             children=[], physics=PhysicsProps(), user_data=material_id(mat))
-        ps = bhkPhysicsSystem.New(file=nif, data=pack_shapes([cs]), parent=co); co.properties.dataID = ps.id; co.properties.bodyID = 0; co.write_properties()
+        ps = bhkPhysicsSystem.New(file=nif, data=game_props(pack_shapes([cs])), parent=co); co.properties.dataID = ps.id; co.properties.bodyID = 0; co.write_properties()
         BSXFlags.New(nif, name='BSX', flags=130, parent=r)
     if root == 'NiNode': nif.rootNode.flags = 14
     nif.save(); return dict(nif='Meshes\\RoseCity\\' + rel.replace('/', '\\') + '.nif', tris=nt, verts=nv, shapes=ns, coll=hk)
