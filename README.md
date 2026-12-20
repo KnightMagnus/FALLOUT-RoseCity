@@ -2,13 +2,13 @@
 
 ![Fallout: Rose City](images/rosecity.jpg)
 
-**[Download 0.2 alpha](https://github.com/KnightMagnus/FALLOUT-RoseCity/releases/download/v0.2-alpha/RoseCity-0.2-alpha.zip)** · [all releases](../../releases)
+**[Download 0.6.7](https://github.com/KnightMagnus/FALLOUT-RoseCity/releases/download/v0.6.7/RoseCity-0.6.7.zip)** · [all releases](../../releases)
 
 A Fallout 4 mod set in Portland, Oregon and the towns around it. New worldspace, a main quest in three acts
 with six endings, about 75 side quests, three radio stations.
 
-**Version 0.2 alpha.** Early build. Expect floating props, rough distant terrain and quests that jam. Every line
-of dialogue is subtitled over silent placeholder audio. NPCs mostly stand at their posts.
+**Version 0.6.7, alpha.** Early build. Expect floating props and quests that jam. Dialogue is voiced with synthetic
+voices and subtitled. NPCs mostly stand at their posts.
 
 ## What's in it
 
@@ -29,12 +29,25 @@ crossings. The Ghoul Quarter. The Brotherhood of Steel. The Children of the Loow
 Vancouver Republic. The NCR's Oregon Volunteers. Some others you'll have to find.
 
 **Side content.** About 75 side quests, repeatable jobs for six factions, five companions, about 30 interiors
-including several vaults, traders in the hubs, roadside caravans, hostiles between towns and loot inside and out.
+including several vaults, CLAUDE 6.7 (a talking robot who can follow you), traders in the hubs, roadside caravans, hostiles between towns and loot inside and out.
 
 **Radio.** Radio Rosewood 92.7 (crooners and strings), Jumptown Radio 96.3 (swing and jump blues), KRSE 101.9 (rock
 and roll). Music only. Track credits in [RADIO_CREDITS.md](RADIO_CREDITS.md).
 
 ## Changes
+
+**0.6.7**
+- Every line of dialogue is voiced. One of Pruitt's lines is still silent.
+- CLAUDE 6.7, a robot companion with jokes. Console commands below.
+- Highway and MAX tunnels you can walk through. Vault 503 now opens into the MAX tunnel.
+- Lloyd Center is more ruined: fallen brick, broken roof, weathered walls.
+- New signs at the Hollywood Theatre, Stark's Vacuums and OMSI.
+- 26 murals and wall paintings, plus small posters, stencils and tags.
+- Bridgeburner toll booths and gates, a Compact bell post, Loowit spore shrines, faction barricades.
+- Mill Ends Park, Lan Su's scholar's rock, Umber's three easels, Sasquatch prints, derailed MAX cars, elephant skeletons.
+- Props in Stark's Vacuums, the Hollywood Theatre, Voodoo Rad Doughnut, Vault 971 and the Hillsboro fab.
+- The Willamette is harder to cross except by bridge. Freight rail added.
+- Distant scenery rebuilt to match.
 
 **0.2**
 - New models: Mount Hood and Mount St. Helens, Big Pink with a mooring mast, the Vigilant (now docked to it), the USS
@@ -73,13 +86,14 @@ and roll). Music only. Track credits in [RADIO_CREDITS.md](RADIO_CREDITS.md).
 
 ## Install
 
-1. Download `RoseCity-0.2-alpha.zip` from [Releases](../../releases).
+1. Download `RoseCity-0.6.7.zip` from [Releases](../../releases).
 2. Copy what is inside its `Data` folder into `Fallout 4\Data`.
-3. Enable the plugins in this order: `RoseCity.esp`, `RoseCity_Slice.esp`, `RoseCity_Radio.esp`.
+3. Enable the plugins in this order: `RoseCity.esp`, `RoseCity_Slice.esp`, `RoseCity_Radio.esp`,
+   `RoseCity_C67.esp`. Optional, last: `RoseCity_AssetTest.esp`, a map that shows every custom asset.
 4. Optional: the `Optional - main menu` folder replaces the main menu video and music. Back up the two vanilla
    files first.
 
-To remove the mod, delete the three plugins and the `RoseCity` folders the zip added.
+To remove the mod, delete the five plugins and the `RoseCity` folders the zip added.
 
 ## Starting
 
@@ -98,6 +112,48 @@ Open the console with `~`. Save before you use any of these.
 | Stuck in geometry | `tcl` to walk through it, `tcl` again to stop |
 | A quest will not move on | `sqs <quest ID>` shows its stages, `setstage <quest ID> <stage>` jumps to one |
 | Lost | `cow RoseCity -2 0` drops you downtown |
+
+### CLAUDE 6.7 companion
+
+| What | Type |
+|---|---|
+| Bring him to you and recruit him | `setstage RC_C67 10` |
+| Bring him without recruiting | `setstage RC_C67 50` |
+| Wait here | `setstage RC_C67 20` |
+| Follow again | `setstage RC_C67 30` |
+| Dismiss | `setstage RC_C67 40` |
+| Spawn a copy of him, only if the codes above fail | `player.placeatme xx000800` |
+
+`xx` is the load-order slot of `RoseCity_C67.esp`: 04 with the plugins in the order above, 05 with the HD texture pack loaded.
+
+Talk to him and he tells a joke, then a menu opens: come with me, wait, trade, dismiss. He takes the companion slot,
+so recruiting him dismisses your current companion. He cannot be killed for good.
+
+### Asset test map
+
+`coc RCAssetTest` takes you there. It is a flat map with no distant scenery (LOD) that shows every custom asset, sorted by type
+from small to big. A model only appears within about two cells, so walk or `tcl` north. Back to the city: `cow RoseCity -2 0`.
+Needs `RoseCity_AssetTest.esp`.
+
+| Row | Type |
+|---|---|
+| Small props, ground props, faction pieces, signs on walls | `cow RCAssetTestWorld 0 0` |
+| Signs | `cow RCAssetTestWorld 0 1` |
+| Posters, stencils and tags | `cow RCAssetTestWorld 0 2` |
+| Murals | `cow RCAssetTestWorld 0 3` |
+| Extra street art and murals | `cow RCAssetTestWorld 0 4` |
+| Street signs | `cow RCAssetTestWorld 0 5` |
+| MAX station signs | `cow RCAssetTestWorld 0 7` |
+| District signs | `cow RCAssetTestWorld 0 8` |
+| Highway signs | `cow RCAssetTestWorld 0 9` |
+| Vehicles and statues | `cow RCAssetTestWorld 0 13` |
+| Buildings | `cow RCAssetTestWorld 0 15` |
+| Lloyd Center, old and new | `cow RCAssetTestWorld 0 17` |
+| Bridges | `cow RCAssetTestWorld 0 18` |
+| Big Pink, the Vigilant, USS Portland | `cow RCAssetTestWorld 0 19` |
+| PDX runways and paving | `cow RCAssetTestWorld 0 21` |
+| Mountains, small copies | `cow RCAssetTestWorld 0 22` |
+| Mountains, full size | `cow RCAssetTestWorld 0 26` |
 
 ### Getting around
 
@@ -263,7 +319,7 @@ slot of `RoseCity.esp`: 01 if it is the first plugin after `Fallout4.esm`, 02 wi
 - The deck of the USS Portland is walked on slightly above where it looks.
 - Distant terrain changes need a full game restart to show, not a reload.
 - Set view distance sliders to max, or distant hills pop.
-- No voice acting. Subtitles on.
+- The new models placed in 0.6.7 have not been play tested yet.
 - Most outdoor NPCs do not walk around yet.
 - Caravans walk a loop near their camp, not town to town.
 - Travel encounters off: `setstage RC_SliceWorld 90`. On: `91`. Force one: `20`.
@@ -278,8 +334,13 @@ slot of `RoseCity.esp`: 01 if it is the first plugin after `Fallout4.esm`, 02 wi
   Impulseman45); Some Trees by El Ha, with trees by Tookiejones and from Commonwealth Conifers Redux.
 - Diners, greenhouses and some clutter: Static Objects and Buildings by Lonnie667, placed unmodified.
 - Mountain shapes: Terrarium elevation tiles (AWS open data). White Stag lettering: Yellowtail font, Apache License 2.0.
+- Other lettering on signs and murals: DejaVu fonts, and Windows fonts baked into pictures. No font files are included.
+- Voices: made with [VoiceStudio](https://github.com/debpalash/voicestudio) and the [OmniVoice](https://huggingface.co/k2-fsa/OmniVoice)
+  model by Han Zhu and coauthors (CC BY-NC). Synthetic voices made from descriptions, not copies of real people. Non-commercial use only.
+  Built with Higgs Materials licensed from Boson AI USA, Inc., Copyright Boson AI USA, Inc., All Rights Reserved and Meta Llama 3
+  licensed under the Meta Llama 3 Community License, Copyright Meta Platforms, Inc., All Right Reserved.
 - Radio music: see [RADIO_CREDITS.md](RADIO_CREDITS.md).
 
-The scripts that made the 0.2 models are in [art/asset_remake](art/asset_remake).
+The scripts that made the new models are in [art/asset_remake](art/asset_remake).
 
 Not affiliated with Bethesda Softworks or ZeniMax.
