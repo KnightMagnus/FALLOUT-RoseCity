@@ -2,13 +2,13 @@
 
 ![Fallout: Rose City](images/rosecity.jpg)
 
-**[Download 0.6.7](https://github.com/KnightMagnus/FALLOUT-RoseCity/releases/download/v0.6.7/RoseCity-0.6.7.zip)** · [all releases](../../releases)
+**[Download 0.7](https://github.com/KnightMagnus/FALLOUT-RoseCity/releases/download/v0.7/RoseCity-0.7.zip)** · [all releases](../../releases)
 
 A Fallout 4 mod set in Portland, Oregon and the towns around it. New worldspace, a main quest in three acts
 with six endings, about 75 side quests, three radio stations.
 
-**Version 0.6.7, alpha.** Early build. Expect floating props and quests that jam. Dialogue is voiced with synthetic
-voices and subtitled. NPCs mostly stand at their posts.
+**Version 0.7, alpha.** Early build. Expect floating props and quests that jam. Dialogue is voiced with synthetic
+voices and subtitled. The new Kenton quests have subtitles only. NPCs mostly stand at their posts.
 
 ## What's in it
 
@@ -17,45 +17,87 @@ Hills and Forest Park, both banks of the Willamette, the east side out to Gresha
 St Johns, Vancouver across the Columbia, Sauvie Island, Lake Oswego, and Oregon City at Willamette Falls. Mount Hood
 on the skyline. About 120 places to find on the Pip-Boy map.
 
-**Landmarks.** Pittock Mansion, Powell's City of Books, OMSI and the USS Blueback, Big Pink, the Hollywood Theatre,
+**Landmarks.** Pittock Mansion, Howell's House of Books, the Oregon Atomic Museum and the USS Blueback, Big Pink, the Hollywood Theatre,
 Lone Fir Cemetery, the Witch's Castle, the Oregon Zoo, the Rose Test Garden, the Oaks Park roller rink, the Anchorage
-Reclamation Coliseum, the Lloyd Center mall, the Steel and Hawthorne bridges, the White Stag sign, Paul Bunyan in Kenton, PDX.
+Reclamation Coliseum, the Lloyd Center mall, the Steel and Hawthorne bridges, the White Stag sign, Paul Bunyan in Kenton, PDX,
+the Swan Island naval yard with the USS Portland, the Three Rivers nuclear plant.
 
 **Story.** You start in Vault 503 under the zoo, with a questionnaire, a missing friend and a crate to deliver. The
 main quest runs in three acts and ends six ways, depending on who you back.
 
-**Factions.** The Rose Accord up in the West Hills. The Co-op at Powell's. The Bridgeburners, who toll the river
+**Factions.** The Rose Accord up in the West Hills. The Co-op at Howell's. The Bridgeburners, who toll the river
 crossings. The Ghoul Quarter. The Brotherhood of Steel. The Children of the Loowit. The Eastside Compact. The Fort
-Vancouver Republic. The NCR's Oregon Volunteers. Some others you'll have to find.
+Vancouver Republic. The Pioneer Scouts,
+who help people leave. Some others you'll have to find.
 
-**Side content.** About 75 side quests, repeatable jobs for six factions, five companions, about 30 interiors
+**Side content.** About 75 side quests, repeatable jobs for six factions, five companions, about 40 interiors
 including several vaults, CLAUDE 6.7 (a talking robot who can follow you), traders in the hubs, roadside caravans, hostiles between towns and loot inside and out.
 
-**Radio.** Radio Rosewood 92.7 (crooners and strings), Jumptown Radio 96.3 (swing and jump blues), KRSE 101.9 (rock
+**Radio.** Radio Rosewood 92.7 (crooners and strings), Jumptown Radio 96.3 (swing and jump blues), Thorn Radio 101.9 (rock
 and roll). Music only. Track credits in [RADIO_CREDITS.md](RADIO_CREDITS.md).
 
 ## Changes
+
+**0.7**
+
+World
+- Swan Island is a naval yard: the USS Portland beside two unfinished warships, with cranes, gun turrets and a gangway to her deck.
+- West Hills smoothed. The sudden cliffs are gone.
+- Roses: 252 pieces around the Rose Test Garden, Ladd's Addition, Peninsula Park, Lone Fir, the arena, downtown and house fences.
+- The Sleeper dig is a scorched bomb crater with the bomb's tail sunk in the slope.
+- Three Rivers, a melted-down nuclear plant above Willamette Falls, with burnt country to the south. Bring rad protection on I-205.
+- Hundreds of outdoor fixes: things moved, straightened or removed, gondola supports, walkers on the bridges.
+- Mount Hood and Mount St. Helens are lower, about three quarters of their old height.
+- The earthquake split a ridge in Forest Park, across from St Johns.
+- New in the city: Elk Fountain and Skidmore Fountain, Ladd's Addition in its real shape, the Multnomaid mill in St Johns, a Liberty ship stern in Vancouver, Jumptown's rail-car homes, the Rosewood garden, the Montavilla bell tower, houses, food carts, billboards and triage tents.
+- Almost 4,000 small pieces of street clutter in Vancouver and North and Northeast Portland, which were bare before.
+- About 1,500 cars and street lamps turned or tilted, so the streets look less tidy.
+
+Places
+- Vault 503 rebuilt as a proper two-storey vault. The main door stays shut until you have a reason to open it.
+- More than 850 interior fixes.
+- Kelly Butte Civil Defense Center, a new shelter to explore by 82nd.
+- Twenty small hidden scenes, with notes to find and no quest marker or map pin.
+- Pittock Mansion is properly furnished.
+- Four faction bases to walk into: the Vigilant, the Compact's Cistern, the Factor's House at Fort Vancouver and the Root Hall behind the Witch's Castle. Nobody lives in them yet.
+
+Things to do
+- Big Paul's Boys: five new quests in Kenton, with the old cannery and what is under it. These lines have subtitles and no voice yet.
+- Each district has its own kind of enemy. Same number of them as before.
+- Abner Pike's caravan walks from the arena to the airport and back. The others still loop near their camps.
+- The mountain changes with the story: tremors, hotter Benson Bubblers and reservoirs, and Ash Fall, when you want a gas mask or a roof and traders stop trading outdoors.
+- The Pioneer Scouts replace the NCR at the airport. Same people and quests, new names and uniforms. Their changed lines are voiced, but the wording is a draft and may change.
+
+Looks
+- The USS Portland has a new design. Big Pink, the arena, the bridges, the MAX trains, Paul Bunyan and others are properly weathered.
+- Better distant versions of the ship, the big buildings and the Vigilant.
+- New main menu music: "Raining Roses in the Fallout".
+- New White Stag support, Lone Fir arch and airport sign. New names: Howell's House of Books, Rad Donuts, Stark's Robots, Pill Hill Medical College, the Oregon Atomic Museum and Thorn Radio.
+- Our own statue, the Lady of the Trident, stands over Fifth Avenue, and Pioneer Courthouse Square has the Weatherman, a robot who shows the forecast by what he wears. Howell's, Stark's Robots, the Atomic Museum and Thorn Radio have new signs.
+- The Montavilla bell post rings.
+- Pruitt's silent line is recorded.
+- The asset test map shows about 370 new pieces, with base-game comparison rows, weather and distance lanes, a collision course and three indoor rooms.
 
 **0.6.7**
 - Every line of dialogue is voiced. One of Pruitt's lines is still silent.
 - CLAUDE 6.7, a robot companion with jokes. Console commands below.
 - Highway and MAX tunnels you can walk through. Vault 503 now opens into the MAX tunnel.
 - Lloyd Center is more ruined: fallen brick, broken roof, weathered walls.
-- New signs at the Hollywood Theatre, Stark's Vacuums and OMSI.
+- New signs at the Hollywood Theatre, Stark's shop and the science museum.
 - 26 murals and wall paintings, plus small posters, stencils and tags.
 - Bridgeburner toll booths and gates, a Compact bell post, Loowit spore shrines, faction barricades.
 - Mill Ends Park, Lan Su's scholar's rock, Umber's three easels, Sasquatch prints, derailed MAX cars, elephant skeletons.
-- Props in Stark's Vacuums, the Hollywood Theatre, Voodoo Rad Doughnut, Vault 971 and the Hillsboro fab.
+- Props in Stark's shop, the Hollywood Theatre, Rad Donuts, Vault 971 and the Hillsboro fab.
 - The Willamette is harder to cross except by bridge. Freight rail added.
 - Distant scenery rebuilt to match.
 
 **0.2**
 - New models: Mount Hood and Mount St. Helens, Big Pink with a mooring mast, the Vigilant (now docked to it), the USS
-  Portland, the St Johns, Steel, Hawthorne and Fremont bridges, Portlandia, Paul Bunyan, the White Stag, Powell's, Union
+  Portland, the St Johns, Steel, Hawthorne and Fremont bridges, the Fifth Avenue statue, Paul Bunyan, the White Stag, Howell's, Union
   Station and Go By Train signs, the Rose Garden Arena, the aerial tram, MAX cars, the Weather Machine, murals.
 - Lloyd Center is a real mall now. The way in is up the rubble at its collapsed north-east corner.
 - The Memorial Coliseum is the Anchorage Reclamation Coliseum, open to the sky.
-- Voodoo Rad Doughnut has its own building and pink boxes. Factions fly banners.
+- Rad Donuts has its own building and pink boxes. Factions fly banners.
 - Inner east side spread out. Lone Fir Cemetery fills two blocks with graves and firs. Alberta Street marker removed.
 - Distant scenery rebuilt to match.
 
@@ -86,14 +128,25 @@ and roll). Music only. Track credits in [RADIO_CREDITS.md](RADIO_CREDITS.md).
 
 ## Install
 
-1. Download `RoseCity-0.6.7.zip` from [Releases](../../releases).
+1. Download `RoseCity-0.7.zip` from [Releases](../../releases).
 2. Copy what is inside its `Data` folder into `Fallout 4\Data`.
 3. Enable the plugins in this order: `RoseCity.esp`, `RoseCity_Slice.esp`, `RoseCity_Radio.esp`,
-   `RoseCity_C67.esp`. Optional, last: `RoseCity_AssetTest.esp`, a map that shows every custom asset.
+   `RoseCity_C67.esp`, `RoseCity_Events.esp`.
+   Optional, last: `RoseCity_AssetTest.esp`, a map that shows every custom asset.
 4. Optional: the `Optional - main menu` folder replaces the main menu video and music. Back up the two vanilla
    files first.
+5. Optional: the `Optional - map icons` folder adds train, rose and fountain icons to the map. Copy its contents into
+   `Fallout 4\Data` and enable `RoseCity_MapIcons.esp` after `RoseCity.esp`. Its three interface files are changed copies of
+   the game's own, made from the current game version. It clashes with mods that replace the same files, such as FallUI Map.
+   Not tested in game yet.
 
-To remove the mod, delete the five plugins and the `RoseCity` folders the zip added.
+**Updating from 0.6.7 or older.** Remove the old version first (the plugins and the `RoseCity` folders), then install 0.7.
+Old files left behind can show up as wrong shapes in the distance. A new game is the safe choice, or a save from before you
+entered Rose City. An older Rose City save may load, but this has not been tested: people and things you already met can stay
+in their old places, and a quest under way may not notice changes. Keep a copy of it, and do not load one made inside Vault 503.
+
+To remove the mod, delete the six plugins and the `RoseCity` folders the zip added. If you used the map icons, also delete
+`RoseCity_MapIcons.esp` and, from `Data\Interface`, `Pipboy_MapPage.swf`, `HUDMenu.swf` and `PowerArmorHUDMenu.swf`.
 
 ## Starting
 
@@ -129,6 +182,17 @@ Open the console with `~`. Save before you use any of these.
 Talk to him and he tells a joke, then a menu opens: come with me, wait, trade, dismiss. He takes the companion slot,
 so recruiting him dismisses your current companion. He cannot be killed for good.
 
+### The mountain and Ash Fall
+
+| What | Type |
+|---|---|
+| Hold the mountain at act 1, 2 or 3 | `setstage RC_EV_Mountain 1`, `2` or `3` |
+| Let it follow the story again | `setstage RC_EV_Mountain 5` |
+| Tremor now | `setstage RC_EV_Mountain 20` |
+| Tremors off / on | `setstage RC_EV_Mountain 90` / `91` |
+| Start Ash Fall / light dusting / stop | `setstage RC_EV_AshFall 20` / `25` / `30` |
+| Ash Fall off / on | `setstage RC_EV_AshFall 90` / `91` |
+
 ### Asset test map
 
 `coc RCAssetTest` takes you there. It is a flat map with no distant scenery (LOD) that shows every custom asset, sorted by type
@@ -155,6 +219,29 @@ Needs `RoseCity_AssetTest.esp`.
 | Mountains, small copies | `cow RCAssetTestWorld 0 22` |
 | Mountains, full size | `cow RCAssetTestWorld 0 26` |
 
+New models in 0.7, in plots on the east side with base-game pieces behind them:
+
+| Plot | Type |
+|---|---|
+| Old Town houses and house kit | `cow RCAssetTestWorld 3 0` |
+| Quake kit | `cow RCAssetTestWorld 5 0` |
+| Dig site | `cow RCAssetTestWorld 3 2` |
+| Kenton cannery and Site K | `cow RCAssetTestWorld 5 2` |
+| Props and civil defence | `cow RCAssetTestWorld 3 4` |
+| Hidden stories (spoilers) | `cow RCAssetTestWorld 5 4` |
+| Forecast lamps, CLAUDE 6.7's cabinet | `cow RCAssetTestWorld 6 4` |
+| Factions | `cow RCAssetTestWorld 3 6` |
+| Warhead sled, USS Blueback | `cow RCAssetTestWorld 6 6` |
+| Bases: Vigilant | `cow RCAssetTestWorld 3 7` |
+| Bases: Cistern | `cow RCAssetTestWorld 4 7` |
+| Bases: Factor's House | `cow RCAssetTestWorld 6 7` |
+| Bases: Root Hall | `cow RCAssetTestWorld 3 9` |
+| Hill fissure | `cow RCAssetTestWorld 5 9` |
+| Three Rivers nuclear plant | `cow RCAssetTestWorld 4 11` |
+| Street life | `cow RCAssetTestWorld 6 11` |
+| Waterfront, shipyard, timber | `cow RCAssetTestWorld 4 15` |
+| Naval yard ships | `cow RCAssetTestWorld 4 19` |
+
 ### Getting around
 
 Outdoors, `cow RoseCity <x> <y>`:
@@ -166,6 +253,9 @@ Outdoors, `cow RoseCity <x> <y>`:
 | Gresham | 19 -1 | | Beaverton | -18 -8 |
 | Troutdale | 25 2 | | Hillsboro | -36 2 |
 | Lake Oswego | -5 -13 | | Oregon City | 5 -26 |
+| Ladd's Addition | 1 -3 | | Three Rivers plant | -1 -26 |
+| Kelly Butte | 10 -3 | | St Johns mill | -11 10 |
+| Kenton cannery | -3 11 | | The Sleeper dig | 34 -8 |
 
 Indoors, `coc <cell>`:
 
@@ -175,6 +265,9 @@ Indoors, `coc <cell>`:
 `RC_Int_Vault1980` `RC_Int_Vault1859` `RC_Int_Vault205` `RC_Int_VaultAirport` `RC_Int_GatewayHorde`
 `RC_Int_NCRCampHQ` `RC_Int_LoneFirTunnel` `RC_Int_RobertsonTunnel` `RC_Int_RosewoodDrain`
 `RC_Int_SmugglersTunnel` `RC_Int_SleeperDig` `RC_Int_DirectorateBunker` `RC_Int_GeothermalTunnel`
+`RC_Int_TimberlineRelay` `RC_Int_Vault1845` `RC_Int_VistaRidgeTunnel`
+`RC_Int_Vigilant` `RC_Int_Cistern` `RC_Int_FactorsHouse` `RC_Int_RootHall` `RC_Int_K1_Cannery` `RC_Int_K1_SiteK`
+`RC_Int_KellyButte`
 `RC_USSPortlandBelowDecks` `RC_VoodooRadDoughnut` `RC_StarksVacuums` `RC_HollywoodTheatre` `RC_OaksRollerRink`
 
 To a person: `player.moveto RC_SliceA_<name>`, for example `player.moveto RC_SliceA_Voll`. If the name is not
@@ -217,6 +310,7 @@ the next, except The Sleeper, where the last six are the endings.
 | 1980 Open House | `RC_SQ_OpenHouse` | 10 11 12 13 14 20 30 31 90 |
 | A Vanport | `RC_SQ_Vanport` | 10 20 30 35 40 45 50 80 90 |
 | Acknowledgments | `RC_SQ_Acknowledgments` | 10 20 30 31 32 40 45 90 |
+| Babe | `RC_SQ_K1_Babe` | 10 11 20 21 22 23 24 25 30 31 32 33 90 |
 | Baker's Dozen | `RC_SQ_BakersDozen` | 10 20 25 30 31 90 |
 | Big Paul Says | `RC_SQ_BigPaul` | 10 20 25 30 31 32 35 90 |
 | Blue Note | `RC_SQ_BlueNote` | 10 21 22 23 30 40 41 90 |
@@ -231,11 +325,13 @@ the next, except The Sleeper, where the last six are the endings.
 | Co-op: Overdue Notices | `RC_Rad_Coop` | radiant job |
 | Compact: Bell Duty | `RC_Rad_Compact` | radiant job |
 | Couples Skate | `RC_SQ_CouplesSkate` | 10 15 20 25 30 40 90 |
+| Dead Freight | `RC_SQ_K1_DeadFreight` | 5 10 15 20 21 25 30 31 32 90 |
 | Deadheading | `RC_SQ_Deadheading` | 10 15 16 30 40 45 50 90 |
 | Deep Station | `RC_SQ_DeepStation` | 10 20 90 |
 | Dock Rats | `RC_SQ_DockRats` | 10 50 90 |
 | Double Feature | `RC_SQ_DoubleFeature` | 10 20 30 40 90 |
 | Eighty-Second | `RC_SQ_EightySecond` | 10 20 25 30 40 41 90 |
+| F-212 | `RC_SQ_K1_F212` | 5 10 20 30 40 45 50 51 90 |
 | Fallow | `RC_SQ_Fallow` | 5 10 20 25 30 31 32 33 34 35 36 90 |
 | Falls Keeper | `RC_SQ_FallsKeeper` | 10 20 30 90 |
 | Fight Night | `RC_SQ_FightNight` | 10 30 40 45 90 |
@@ -257,7 +353,8 @@ the next, except The Sleeper, where the last six are the endings.
 | Mail Call | `RC_SQ_MailCall` | 10 20 30 31 90 |
 | Model Prisoners | `RC_SQ_ModelPrisoners` | 10 20 30 40 90 |
 | Movement Orders | `RC_SQ_MoveOrders` | 10 21 22 23 31 32 40 50 90 |
-| NCR: Supply Line | `RC_SQ_SupplyLine` | 10 20 30 35 40 50 90 |
+| Supply Line | `RC_SQ_SupplyLine` | 10 20 30 35 40 50 90 |
+| Names on the Manifest | `RC_SQ_K1_Names` | 10 20 25 26 27 30 31 32 50 51 52 53 54 56 60 61 62 63 64 65 66 90 |
 | Our Lady of the Trident | `RC_SQ_Trident` | 10 20 30 40 50 90 |
 | Papers | `RC_SQ_Papers` | 10 20 22 24 30 50 51 52 90 |
 | Partly Cloudy | `RC_SQ_PartlyCloudy` | 10 20 25 30 31 32 50 90 |
@@ -273,6 +370,7 @@ the next, except The Sleeper, where the last six are the endings.
 | Second Opinion | `RC_SQ_SecondOpinion` | 10 20 40 45 50 60 65 75 90 |
 | Siding Nine | `RC_SQ_SidingNine` | 10 30 31 90 |
 | Signal Boost | `RC_SQ_SignalBoost` | 10 20 30 31 32 90 |
+| Site K | `RC_SQ_K1_SiteK` | 10 20 21 22 23 24 25 26 30 35 36 40 50 60 90 91 92 93 94 |
 | Smallest Claim | `RC_SQ_SmallestClaim` | 10 11 12 13 14 15 16 17 50 |
 | Suction | `RC_SQ_Suction` | 10 30 35 40 90 |
 | Taking Root | `RC_SQ_TakingRoot` | 10 20 90 |
@@ -319,28 +417,35 @@ slot of `RoseCity.esp`: 01 if it is the first plugin after `Fallout4.esm`, 02 wi
 - The deck of the USS Portland is walked on slightly above where it looks.
 - Distant terrain changes need a full game restart to show, not a reload.
 - Set view distance sliders to max, or distant hills pop.
-- The new models placed in 0.6.7 have not been play tested yet.
+- Nobody has seen most of what is new in 0.7 in the game yet. It has only been checked in the files. Expect rough spots.
+- The 265 lines of the new Kenton quests have subtitles and no voice yet.
 - Most outdoor NPCs do not walk around yet.
-- Caravans walk a loop near their camp, not town to town.
+- Only Abner Pike's caravan walks town to town. The others loop near their camp.
 - Travel encounters off: `setstage RC_SliceWorld 90`. On: `91`. Force one: `20`.
 - If the SPECIAL menu at the start leaves you stuck, see "If you are stuck" above.
 
 ## Credits
 
 - Fallout 4 and its assets: Bethesda Game Studios. This mod ships none of the base game's
-  files as they are. The Vigilant, Portlandia and Paul Bunyan are built from reworked base-game parts.
+  files as they are. The Vigilant and Paul Bunyan are built from reworked base-game parts. 
+- Lady of the Trident: original figure and trident made for this mod. No third-party or base-game model parts.
+- Weatherman and forecast lamps: original models and textures made for this mod.
 - Terrain from USGS 3DEP elevation data. Streets, rail and shoreline from OpenStreetMap contributors (ODbL).
 - Trees: Fallout Coniferous Revival by Silverfox600; Boston Natural Surroundings (tree models credited to
   Impulseman45); Some Trees by El Ha, with trees by Tookiejones and from Commonwealth Conifers Redux.
 - Diners, greenhouses and some clutter: Static Objects and Buildings by Lonnie667, placed unmodified.
 - Mountain shapes: Terrarium elevation tiles (AWS open data). White Stag lettering: Yellowtail font, Apache License 2.0.
 - Other lettering on signs and murals: DejaVu fonts, and Windows fonts baked into pictures. No font files are included.
+- Lettering on the newer signs, floats and packaging, SIL Open Font License: Alfa Slab One, Anton, Archivo Black, Barlow Condensed, Bebas Neue,
+  Bungee, Carlito, Francois One, Liberation, Limelight, Lobster, Pacifico, Patrick Hand, Rye, Saira Stencil One. Apache License
+  2.0: Permanent Marker, Rock Salt.
+- Main menu music: "Raining Roses in the Fallout", the mod author's own song, made with Suno.
 - Voices: made with [VoiceStudio](https://github.com/debpalash/voicestudio) and the [OmniVoice](https://huggingface.co/k2-fsa/OmniVoice)
   model by Han Zhu and coauthors (CC BY-NC). Synthetic voices made from descriptions, not copies of real people. Non-commercial use only.
   Built with Higgs Materials licensed from Boson AI USA, Inc., Copyright Boson AI USA, Inc., All Rights Reserved and Meta Llama 3
   licensed under the Meta Llama 3 Community License, Copyright Meta Platforms, Inc., All Right Reserved.
 - Radio music: see [RADIO_CREDITS.md](RADIO_CREDITS.md).
 
-The scripts that made the new models are in [art/asset_remake](art/asset_remake).
+Scripts for many of the models are in [art/asset_remake](art/asset_remake).
 
 Not affiliated with Bethesda Softworks or ZeniMax.

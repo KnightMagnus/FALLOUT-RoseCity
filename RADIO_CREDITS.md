@@ -1,6 +1,6 @@
 # Rose City radio: music credits
 
-The new music on Radio Rosewood, Jumptown Radio and KRSE is used under the licenses below. Each track was converted to xWMA and its loudness was evened out (about -16 LUFS); nothing else was changed. That conversion is the only modification.
+The new music on Radio Rosewood, Jumptown Radio and Thorn Radio is used under the licenses below. Each track was converted to xWMA and its loudness was evened out (about -16 LUFS); nothing else was changed. That conversion is the only modification.
 
 ## Radio Rosewood
 
@@ -30,7 +30,7 @@ The new music on Radio Rosewood, Jumptown Radio and KRSE is used under the licen
 - "You Believed It Yourself" by JeffSpeed68 (Stefan Kartenberg), featuring fluffy (https://ccmixter.org/files/fluffy/28587), https://ccmixter.org/files/JeffSpeed68/54081. Licensed under Creative Commons Attribution 3.0 (CC BY 3.0), http://creativecommons.org/licenses/by/3.0/
 - "The Cold Wood Stove Blues (New Orleans Mix)" by romancito (Calling Sister Midnight), featuring stefsax, https://ccmixter.org/files/romancito/21949. Licensed under Creative Commons Attribution 3.0 (CC BY 3.0), http://creativecommons.org/licenses/by/3.0/
 
-## KRSE
+## Thorn Radio
 
 - "Malt Shop Bop" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/
 - "Sock Hop" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/
