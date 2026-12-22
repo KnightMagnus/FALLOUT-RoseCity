@@ -2,12 +2,12 @@
 
 ![Fallout: Rose City](images/rosecity.jpg)
 
-**[Download 0.7](https://github.com/KnightMagnus/FALLOUT-RoseCity/releases/download/v0.7/RoseCity-0.7.zip)** · [all releases](../../releases)
+**Download 0.7.1: [part 1](https://github.com/KnightMagnus/FALLOUT-RoseCity/releases/download/v0.7.1/RoseCity-0.7.1-part1of2.zip) and [part 2](https://github.com/KnightMagnus/FALLOUT-RoseCity/releases/download/v0.7.1/RoseCity-0.7.1-part2of2.zip)** (you need both) · [all releases](../../releases)
 
 A Fallout 4 mod set in Portland, Oregon and the towns around it. New worldspace, a main quest in three acts
 with six endings, about 75 side quests, three radio stations.
 
-**Version 0.7, alpha.** Early build. Expect floating props and quests that jam. Dialogue is voiced with synthetic
+**Version 0.7.1, alpha.** Early build. Expect floating props and quests that jam. Dialogue is voiced with synthetic
 voices and subtitled. The new Kenton quests have subtitles only. NPCs mostly stand at their posts.
 
 ## What's in it
@@ -17,9 +17,9 @@ Hills and Forest Park, both banks of the Willamette, the east side out to Gresha
 St Johns, Vancouver across the Columbia, Sauvie Island, Lake Oswego, and Oregon City at Willamette Falls. Mount Hood
 on the skyline. About 120 places to find on the Pip-Boy map.
 
-**Landmarks.** Pittock Mansion, Howell's House of Books, the Oregon Atomic Museum and the USS Blueback, Big Pink, the Hollywood Theatre,
+**Landmarks.** Pittock Mansion, Howell's House of Books, the Oregon Atomic Museum and the USS Blueback, Big Pink, Hollywood Cinema,
 Lone Fir Cemetery, the Witch's Castle, the Oregon Zoo, the Rose Test Garden, the Oaks Park roller rink, the Anchorage
-Reclamation Coliseum, the Lloyd Center mall, the Steel and Hawthorne bridges, the White Stag sign, Paul Bunyan in Kenton, PDX,
+Reclamation Coliseum, the Floyd Center mall, the Steel and Hawthorne bridges, the White Stag sign, Paul Bunyan in Kenton, PDX,
 the Swan Island naval yard with the USS Portland, the Three Rivers nuclear plant.
 
 **Story.** You start in Vault 503 under the zoo, with a questionnaire, a missing friend and a crate to deliver. The
@@ -37,6 +37,38 @@ including several vaults, CLAUDE 6.7 (a talking robot who can follow you), trade
 and roll). Music only. Track credits in [RADIO_CREDITS.md](RADIO_CREDITS.md).
 
 ## Changes
+
+**0.7.1**
+
+Fixed
+- Characters no longer say "pause 400 milliseconds" out loud. About 2,100 lines are recorded again.
+- The cooling tower and five other pieces of the Three Rivers plant were missing. They are back.
+- The submarine by the Swan Island shipyard sits in the river instead of flying over it.
+- Pittock Mansion has its missing front walls, and the door stands in a doorway.
+- Black patches of ground all over the map.
+- About 460 stop and speed signs faced the wrong way. Old billboards that clashed with the new ones are gone.
+- More than 3,700 floating or misplaced pieces moved into place, 496 hanging wires joined to their poles and 100 stray pieces removed, all over the map. Stairs in the Rose Test Garden and on many slopes now reach the ground.
+- Posters and signs that hung in the air are on a wall or gone. Trees no longer grow through cars, benches and buildings.
+- The MAX platforms have no holes in the floor, and the Clackamas platform stands in the open. The Oaks Park carousel roof is joined to its post.
+- Distant land that showed sky through it, and burnt trees floating south of the plant.
+
+Changed
+- The zoo, its station and car park, the Hoyt trailhead and the Japanese Garden are spaced out over the hill, with a worn trail between them.
+- Vault 503 has no map pin from the start any more. You discover it at its main door in the tunnel.
+- Kelly Butte has a gentle slope where a strip of hill stood on its own, and 55 fewer poles. Rocky Butte has rocks.
+- The dig site: the bomb's tail shows clearly, the work lights point at the hole, fewer fallen trees.
+- Lloyd Center is now Floyd Center, and the Hollywood Theatre is now Hollywood Cinema.
+
+New
+- A crack runs along the bottom of the split ridge in Forest Park. Falling in kills you.
+- Radioactive sludge leaks out of the Three Rivers plant and runs down to the river. Wading in it adds 15 rads a second.
+- The Oregon Atomic Museum is a full-size riverfront museum on both sides of Division, wrecked by the earthquake.
+- The Pioneer Scouts have a proper camp at the airport, with a gate sign, climbing tower and archery range. Lou Danner and Cook Benita Salas stand outside in it; before, they were sealed in the bunker.
+- Briarwalkers, feral ghouls with rose cane growing through them. Six haunt the Rose Test Garden and four are in Forest Park.
+- Rosewood Clinic is furnished.
+- The Old Town tunnels are dressed with 437 more pieces.
+- Forest carries on past the edge of the map, about 49,500 distant trees. Distant ground is sharper and shows the roads.
+- The download comes in two parts.
 
 **0.7**
 
@@ -82,12 +114,12 @@ Looks
 - Every line of dialogue is voiced. One of Pruitt's lines is still silent.
 - CLAUDE 6.7, a robot companion with jokes. Console commands below.
 - Highway and MAX tunnels you can walk through. Vault 503 now opens into the MAX tunnel.
-- Lloyd Center is more ruined: fallen brick, broken roof, weathered walls.
-- New signs at the Hollywood Theatre, Stark's shop and the science museum.
+- Floyd Center is more ruined: fallen brick, broken roof, weathered walls.
+- New signs at Hollywood Cinema, Stark's shop and the science museum.
 - 26 murals and wall paintings, plus small posters, stencils and tags.
 - Bridgeburner toll booths and gates, a Compact bell post, Loowit spore shrines, faction barricades.
 - Mill Ends Park, Lan Su's scholar's rock, Umber's three easels, Sasquatch prints, derailed MAX cars, elephant skeletons.
-- Props in Stark's shop, the Hollywood Theatre, Rad Donuts, Vault 971 and the Hillsboro fab.
+- Props in Stark's shop, Hollywood Cinema, Rad Donuts, Vault 971 and the Hillsboro fab.
 - The Willamette is harder to cross except by bridge. Freight rail added.
 - Distant scenery rebuilt to match.
 
@@ -95,7 +127,7 @@ Looks
 - New models: Mount Hood and Mount St. Helens, Big Pink with a mooring mast, the Vigilant (now docked to it), the USS
   Portland, the St Johns, Steel, Hawthorne and Fremont bridges, the Fifth Avenue statue, Paul Bunyan, the White Stag, Howell's, Union
   Station and Go By Train signs, the Rose Garden Arena, the aerial tram, MAX cars, the Weather Machine, murals.
-- Lloyd Center is a real mall now. The way in is up the rubble at its collapsed north-east corner.
+- Floyd Center is a real mall now. The way in is up the rubble at its collapsed north-east corner.
 - The Memorial Coliseum is the Anchorage Reclamation Coliseum, open to the sky.
 - Rad Donuts has its own building and pink boxes. Factions fly banners.
 - Inner east side spread out. Lone Fir Cemetery fills two blocks with graves and firs. Alberta Street marker removed.
@@ -124,26 +156,31 @@ Looks
 ## Needs
 
 - Fallout 4 on PC, current Steam version. No DLC.
-- A few GB free.
+- About 5 GB free for the mod, and 2.5 GB more for the two downloads while you install.
 
 ## Install
 
-1. Download `RoseCity-0.7.zip` from [Releases](../../releases).
-2. Copy what is inside its `Data` folder into `Fallout 4\Data`.
+1. Download both parts from [Releases](../../releases): `RoseCity-0.7.1-part1of2.zip` and `RoseCity-0.7.1-part2of2.zip`.
+   Part 1 holds the plugins, models, voices and music. Part 2 holds the textures. With only one of them the mod is broken:
+   no part 1, no mod; no part 2, purple or missing surfaces.
+2. Unzip both. They are two ordinary zips, so either order works, and right-click, *Extract All* in Windows is enough.
+   Copy what is inside each `Data` folder into `Fallout 4\Data`. If Windows asks about folders with the same name, let it merge them.
+   With a mod manager, install both parts as two mods and enable both. Neither overwrites the other.
 3. Enable the plugins in this order: `RoseCity.esp`, `RoseCity_Slice.esp`, `RoseCity_Radio.esp`,
    `RoseCity_C67.esp`, `RoseCity_Events.esp`.
-   Optional, last: `RoseCity_AssetTest.esp`, a map that shows every custom asset.
-4. Optional: the `Optional - main menu` folder replaces the main menu video and music. Back up the two vanilla
+   Optional, last: `RoseCity_AssetTest.esp`, a map that shows almost every custom asset.
+4. Optional: the `Optional - main menu` folder in part 1 replaces the main menu video and music. Back up the two vanilla
    files first.
-5. Optional: the `Optional - map icons` folder adds train, rose and fountain icons to the map. Copy its contents into
+5. Optional: the `Optional - map icons` folder in part 1 adds train, rose and fountain icons to the map. Copy its contents into
    `Fallout 4\Data` and enable `RoseCity_MapIcons.esp` after `RoseCity.esp`. Its three interface files are changed copies of
    the game's own, made from the current game version. It clashes with mods that replace the same files, such as FallUI Map.
    Not tested in game yet.
 
-**Updating from 0.6.7 or older.** Remove the old version first (the plugins and the `RoseCity` folders), then install 0.7.
-Old files left behind can show up as wrong shapes in the distance. A new game is the safe choice, or a save from before you
-entered Rose City. An older Rose City save may load, but this has not been tested: people and things you already met can stay
-in their old places, and a quest under way may not notice changes. Keep a copy of it, and do not load one made inside Vault 503.
+**Updating from 0.7 or older.** Remove the old version first (the plugins and the `RoseCity` folders), then install both parts.
+Old files left behind can show up as wrong shapes in the distance. Restart the game fully afterwards. A new game is the best way
+to see everything in its right place, because doors, map markers and people have moved since 0.7. A save from before you entered
+Rose City should work too. An older Rose City save may load, but this has not been tested: people, doors and markers you already met can
+stay in their old places, and a quest under way may not notice changes. Keep a copy of it, and do not load one made inside Vault 503.
 
 To remove the mod, delete the six plugins and the `RoseCity` folders the zip added. If you used the map icons, also delete
 `RoseCity_MapIcons.esp` and, from `Data\Interface`, `Pipboy_MapPage.swf`, `HUDMenu.swf` and `PowerArmorHUDMenu.swf`.
@@ -195,7 +232,7 @@ so recruiting him dismisses your current companion. He cannot be killed for good
 
 ### Asset test map
 
-`coc RCAssetTest` takes you there. It is a flat map with no distant scenery (LOD) that shows every custom asset, sorted by type
+`coc RCAssetTest` takes you there. It is a flat map with no distant scenery (LOD) that shows almost every custom asset, sorted by type
 from small to big. A model only appears within about two cells, so walk or `tcl` north. Back to the city: `cow RoseCity -2 0`.
 Needs `RoseCity_AssetTest.esp`.
 
@@ -212,14 +249,14 @@ Needs `RoseCity_AssetTest.esp`.
 | Highway signs | `cow RCAssetTestWorld 0 9` |
 | Vehicles and statues | `cow RCAssetTestWorld 0 13` |
 | Buildings | `cow RCAssetTestWorld 0 15` |
-| Lloyd Center, old and new | `cow RCAssetTestWorld 0 17` |
+| Floyd Center, old and new | `cow RCAssetTestWorld 0 17` |
 | Bridges | `cow RCAssetTestWorld 0 18` |
 | Big Pink, the Vigilant, USS Portland | `cow RCAssetTestWorld 0 19` |
 | PDX runways and paving | `cow RCAssetTestWorld 0 21` |
 | Mountains, small copies | `cow RCAssetTestWorld 0 22` |
 | Mountains, full size | `cow RCAssetTestWorld 0 26` |
 
-New models in 0.7, in plots on the east side with base-game pieces behind them:
+New models since 0.7, in plots on the east side with base-game pieces behind them:
 
 | Plot | Type |
 |---|---|
@@ -241,6 +278,7 @@ New models in 0.7, in plots on the east side with base-game pieces behind them:
 | Street life | `cow RCAssetTestWorld 6 11` |
 | Waterfront, shipyard, timber | `cow RCAssetTestWorld 4 15` |
 | Naval yard ships | `cow RCAssetTestWorld 4 19` |
+| Oregon Atomic Museum | `cow RCAssetTestWorld 7 16` |
 
 ### Getting around
 
@@ -417,7 +455,9 @@ slot of `RoseCity.esp`: 01 if it is the first plugin after `Fallout4.esm`, 02 wi
 - The deck of the USS Portland is walked on slightly above where it looks.
 - Distant terrain changes need a full game restart to show, not a reload.
 - Set view distance sliders to max, or distant hills pop.
-- Nobody has seen most of what is new in 0.7 in the game yet. It has only been checked in the files. Expect rough spots.
+- The fixes and new places in 0.7.1 have only been checked in the files. Nobody has seen them in the game yet, and much of 0.7 has
+  had little play time. Expect rough spots.
+- The sharper distant ground has not been measured for frame rate.
 - The 265 lines of the new Kenton quests have subtitles and no voice yet.
 - Most outdoor NPCs do not walk around yet.
 - Only Abner Pike's caravan walks town to town. The others loop near their camp.

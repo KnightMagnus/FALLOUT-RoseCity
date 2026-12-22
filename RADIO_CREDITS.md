@@ -43,3 +43,7 @@ The new music on Radio Rosewood, Jumptown Radio and Thorn Radio is used under th
 ## Base-game songs
 
 The stations also play songs from Fallout 4's own Diamond City Radio and Classical Radio. They are referenced from the base game's records and archives; no Bethesda audio is included in this mod.
+
+# Pioneer Scouts camp
+
+Our own models and textures; nothing comes from Fallout 76. Lettering: Patrick Hand (Patrick Wagesreiter, SIL Open Font License 1.1), DejaVu Serif Bold and DejaVu Sans Bold (DejaVu and Bitstream Vera licence). No font files are shipped.
