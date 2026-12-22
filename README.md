@@ -2,12 +2,12 @@
 
 ![Fallout: Rose City](images/rosecity.jpg)
 
-**Download 0.7.1: [part 1](https://github.com/KnightMagnus/FALLOUT-RoseCity/releases/download/v0.7.1/RoseCity-0.7.1-part1of2.zip) and [part 2](https://github.com/KnightMagnus/FALLOUT-RoseCity/releases/download/v0.7.1/RoseCity-0.7.1-part2of2.zip)** (you need both) · [all releases](../../releases)
+**Download 0.7.2: [part 1](https://github.com/KnightMagnus/FALLOUT-RoseCity/releases/download/v0.7.2/RoseCity-0.7.2-part1of2.zip) and [part 2](https://github.com/KnightMagnus/FALLOUT-RoseCity/releases/download/v0.7.2/RoseCity-0.7.2-part2of2.zip)** (you need both) · [all releases](../../releases)
 
 A Fallout 4 mod set in Portland, Oregon and the towns around it. New worldspace, a main quest in three acts
 with six endings, about 75 side quests, three radio stations.
 
-**Version 0.7.1, alpha.** Early build. Expect floating props and quests that jam. Dialogue is voiced with synthetic
+**Version 0.7.2, alpha.** Early build. Expect floating props and quests that jam. Dialogue is voiced with synthetic
 voices and subtitled. The new Kenton quests have subtitles only. NPCs mostly stand at their posts.
 
 ## What's in it
@@ -37,6 +37,19 @@ including several vaults, CLAUDE 6.7 (a talking robot who can follow you), trade
 and roll). Music only. Track credits in [RADIO_CREDITS.md](RADIO_CREDITS.md).
 
 ## Changes
+
+**0.7.2**
+
+New
+- The Floyd Center mall is furnished: shops, a food court, skate night on the ice rink, stockrooms and the rooms upstairs, with 46 containers to search.
+- Pill Hill Medical College has a hospital to explore: three floors, a basement, 40 medical containers, a locked pharmacy and 13 feral ghouls. The way in is the waiting room under the broken south wing.
+- The Washington Park amphitheatre, beside the Rose Test Garden, is dug out of the hill. A level path leads in from the road to the stage and its stone seats.
+- The tunnels under Old Town are now the Beijing Tunnels, with a spy story, three notes to find and new lines from Bunco and Rourke.
+- The asset test map also shows the Pioneer Scouts camp, the Forest Park crack and the Three Rivers sludge.
+- A new White Stag sign: the real outline of Oregon in amber bulbs, "Rose City" in red neon with a rose, and a second head that locals painted on boards and nailed behind the stag's neck.
+
+Changed
+- The distant view matches the amphitheatre, the hospital and the new sign.
 
 **0.7.1**
 
@@ -160,7 +173,7 @@ Looks
 
 ## Install
 
-1. Download both parts from [Releases](../../releases): `RoseCity-0.7.1-part1of2.zip` and `RoseCity-0.7.1-part2of2.zip`.
+1. Download both parts from [Releases](../../releases): `RoseCity-0.7.2-part1of2.zip` and `RoseCity-0.7.2-part2of2.zip`.
    Part 1 holds the plugins, models, voices and music. Part 2 holds the textures. With only one of them the mod is broken:
    no part 1, no mod; no part 2, purple or missing surfaces.
 2. Unzip both. They are two ordinary zips, so either order works, and right-click, *Extract All* in Windows is enough.
@@ -176,7 +189,7 @@ Looks
    the game's own, made from the current game version. It clashes with mods that replace the same files, such as FallUI Map.
    Not tested in game yet.
 
-**Updating from 0.7 or older.** Remove the old version first (the plugins and the `RoseCity` folders), then install both parts.
+**Updating from 0.7.1 or older.** Remove the old version first (the plugins and the `RoseCity` folders), then install both parts.
 Old files left behind can show up as wrong shapes in the distance. Restart the game fully afterwards. A new game is the best way
 to see everything in its right place, because doors, map markers and people have moved since 0.7. A save from before you entered
 Rose City should work too. An older Rose City save may load, but this has not been tested: people, doors and markers you already met can
@@ -279,6 +292,9 @@ New models since 0.7, in plots on the east side with base-game pieces behind the
 | Waterfront, shipyard, timber | `cow RCAssetTestWorld 4 15` |
 | Naval yard ships | `cow RCAssetTestWorld 4 19` |
 | Oregon Atomic Museum | `cow RCAssetTestWorld 7 16` |
+| Pioneer Scouts camp | `cow RCAssetTestWorld 4 6` |
+| Forest Park crack (`tcl` to look in) | `cow RCAssetTestWorld 5 18` |
+| Three Rivers sludge | `cow RCAssetTestWorld 7 14` |
 
 ### Getting around
 
@@ -294,6 +310,8 @@ Outdoors, `cow RoseCity <x> <y>`:
 | Ladd's Addition | 1 -3 | | Three Rivers plant | -1 -26 |
 | Kelly Butte | 10 -3 | | St Johns mill | -11 10 |
 | Kenton cannery | -3 11 | | The Sleeper dig | 34 -8 |
+| Pill Hill hospital | -7 -8 | | Floyd Center | 1 3 |
+| Atomic Museum | -1 -3 | | Amphitheatre | -10 -1 |
 
 Indoors, `coc <cell>`:
 
@@ -305,8 +323,10 @@ Indoors, `coc <cell>`:
 `RC_Int_SmugglersTunnel` `RC_Int_SleeperDig` `RC_Int_DirectorateBunker` `RC_Int_GeothermalTunnel`
 `RC_Int_TimberlineRelay` `RC_Int_Vault1845` `RC_Int_VistaRidgeTunnel`
 `RC_Int_Vigilant` `RC_Int_Cistern` `RC_Int_FactorsHouse` `RC_Int_RootHall` `RC_Int_K1_Cannery` `RC_Int_K1_SiteK`
-`RC_Int_KellyButte`
+`RC_Int_KellyButte` `RC_Int_PillHillHospital`
 `RC_USSPortlandBelowDecks` `RC_VoodooRadDoughnut` `RC_StarksVacuums` `RC_HollywoodTheatre` `RC_OaksRollerRink`
+
+Some cells keep an old name so that saves still work: `RC_ShanghaiTunnels` is the Beijing Tunnels.
 
 To a person: `player.moveto RC_SliceA_<name>`, for example `player.moveto RC_SliceA_Voll`. If the name is not
 accepted, `help <name> 4` lists what the game knows.
@@ -455,7 +475,7 @@ slot of `RoseCity.esp`: 01 if it is the first plugin after `Fallout4.esm`, 02 wi
 - The deck of the USS Portland is walked on slightly above where it looks.
 - Distant terrain changes need a full game restart to show, not a reload.
 - Set view distance sliders to max, or distant hills pop.
-- The fixes and new places in 0.7.1 have only been checked in the files. Nobody has seen them in the game yet, and much of 0.7 has
+- Apart from the White Stag sign, everything new in 0.7.2 has only been checked in the files, not in the game, and much of 0.7 and 0.7.1 has
   had little play time. Expect rough spots.
 - The sharper distant ground has not been measured for frame rate.
 - The 265 lines of the new Kenton quests have subtitles and no voice yet.
@@ -474,7 +494,8 @@ slot of `RoseCity.esp`: 01 if it is the first plugin after `Fallout4.esm`, 02 wi
 - Trees: Fallout Coniferous Revival by Silverfox600; Boston Natural Surroundings (tree models credited to
   Impulseman45); Some Trees by El Ha, with trees by Tookiejones and from Commonwealth Conifers Redux.
 - Diners, greenhouses and some clutter: Static Objects and Buildings by Lonnie667, placed unmodified.
-- Mountain shapes: Terrarium elevation tiles (AWS open data). White Stag lettering: Yellowtail font, Apache License 2.0.
+- Mountain shapes: Terrarium elevation tiles (AWS open data). White Stag sign: outline of Oregon from Natural Earth (public domain).
+- Lettering on murals and some signs: Yellowtail font, Apache License 2.0.
 - Other lettering on signs and murals: DejaVu fonts, and Windows fonts baked into pictures. No font files are included.
 - Lettering on the newer signs, floats and packaging, SIL Open Font License: Alfa Slab One, Anton, Archivo Black, Barlow Condensed, Bebas Neue,
   Bungee, Carlito, Francois One, Liberation, Limelight, Lobster, Pacifico, Patrick Hand, Rye, Saira Stencil One. Apache License
