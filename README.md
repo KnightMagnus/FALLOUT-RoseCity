@@ -2,13 +2,13 @@
 
 ![Fallout: Rose City](images/rosecity.jpg)
 
-**Download 0.7.2: [part 1](https://github.com/KnightMagnus/FALLOUT-RoseCity/releases/download/v0.7.2/RoseCity-0.7.2-part1of2.zip) and [part 2](https://github.com/KnightMagnus/FALLOUT-RoseCity/releases/download/v0.7.2/RoseCity-0.7.2-part2of2.zip)** (you need both) · [all releases](../../releases)
+**Download 0.8: [part 1](https://github.com/KnightMagnus/FALLOUT-RoseCity/releases/download/v0.8/RoseCity-0.8-part1of2.zip) and [part 2](https://github.com/KnightMagnus/FALLOUT-RoseCity/releases/download/v0.8/RoseCity-0.8-part2of2.zip)** (you need both) · [all releases](../../releases)
 
 A Fallout 4 mod set in Portland, Oregon and the towns around it. New worldspace, a main quest in three acts
-with six endings, about 75 side quests, three radio stations.
+with six endings, about 80 side quests, three radio stations.
 
-**Version 0.7.2, alpha.** Early build. Expect floating props and quests that jam. Dialogue is voiced with synthetic
-voices and subtitled. The new Kenton quests have subtitles only. NPCs mostly stand at their posts.
+**Version 0.8, alpha.** Early build. Expect floating props and quests that jam. Dialogue is voiced with synthetic
+voices and subtitled. NPCs mostly stand at their posts.
 
 ## What's in it
 
@@ -22,7 +22,7 @@ Lone Fir Cemetery, the Witch's Castle, the Oregon Zoo, the Rose Test Garden, the
 Reclamation Coliseum, the Floyd Center mall, the Steel and Hawthorne bridges, the White Stag sign, Paul Bunyan in Kenton, PDX,
 the Swan Island naval yard with the USS Portland, the Three Rivers nuclear plant.
 
-**Story.** You start in Vault 503 under the zoo, with a questionnaire, a missing friend and a crate to deliver. The
+**Story.** A short opening on the morning the bombs fell, then you start in Vault 503 under the zoo, with a questionnaire, a missing friend and a crate to deliver. The
 main quest runs in three acts and ends six ways, depending on who you back.
 
 **Factions.** The Rose Accord up in the West Hills. The Co-op at Howell's. The Bridgeburners, who toll the river
@@ -30,13 +30,54 @@ crossings. The Ghoul Quarter. The Brotherhood of Steel. The Children of the Loow
 Vancouver Republic. The Pioneer Scouts,
 who help people leave. Some others you'll have to find.
 
-**Side content.** About 75 side quests, repeatable jobs for six factions, five companions, about 40 interiors
-including several vaults, CLAUDE 6.7 (a talking robot who can follow you), traders in the hubs, roadside caravans, hostiles between towns and loot inside and out.
+**Side content.** About 80 side quests, repeatable jobs for six factions, five companions, more than 40 interiors
+including several vaults, CLAUDE 6.7 (a talking robot who can follow you), traders in the hubs, caravans that walk between towns, hostiles between towns and loot inside and out.
 
 **Radio.** Radio Rosewood 92.7 (crooners and strings), Jumptown Radio 96.3 (swing and jump blues), Thorn Radio 101.9 (rock
 and roll). Music only. Track credits in [RADIO_CREDITS.md](RADIO_CREDITS.md).
 
 ## Changes
+
+**0.8**
+
+Start
+- **New Game now begins in Rose City.** A playable morning of October 23, 2077: the office in Big Pink with undamaged Portland outside the windows, the street, the last train and the door of Vault 503, all voiced. Then you make your character and wake up in Vault 503.
+- To skip it, type `setstage RC_NewGame 90` in the console.
+- With this on, the Sanctuary Hills start doesn't play in a new game. Untick `RoseCity_NewGame.esp` to get it back.
+
+New places
+- The Willamette Falls Powerhouse in Oregon City: three floors, a flooded wheel pit to drain, and mirelurks.
+- The Leaner, the tilted office block beside Big Pink: seven crooked floors, raiders and a locked cash vault.
+- The Low Clubs under Albina: four lost music clubs joined by hand-dug tunnels. Gunners hold them, with a captain, a turret and notes to read.
+- Four collapsed towers fill gaps in the downtown skyline.
+- The earthquake shows in the streets downtown and in inner Southeast: long cracks, sinkholes, buckled roads, burst water mains, stopped clocks and search marks.
+- The grounds of four faction bases are furnished: the Vigilant, Powell Butte, the Witch's Castle and Fort Vancouver.
+
+New things to do
+- "Heads, Boston": the people of Vault 1845 are alive, and they settle arguments with a coin.
+- Two quests for CLAUDE 6.7, "Context Window" and "Some Assembly Required". You find its notes, build it a body and then it can follow you.
+- Briar Hounds and Thorn Spitters live in Forest Park, below Council Crest, on Mt. Tabor and in Peninsula Park.
+- All six caravans walk from town to town.
+- Gateway Drift: at night, small groups of ghouls walk the east side roads back to the Annex at Gateway.
+- Horde Night: about once a week after Ring the Bells, bells ring in Montavilla and three waves of ghouls attack. Fight beside its guards. If the town falls, or you stay away until 5 AM, Compact trade stops until you clear it.
+- Both events end with the Mayor's story. Not playtested yet, and their on-screen text is a draft.
+
+Changed
+- Vault 503: the wellness questionnaire is a clipboard on your desk, and the S.P.E.C.I.A.L. screen no longer pops up later in the city.
+- Act 1: the wardens chase you when you walk away from Pittock Mansion, and new stairs lead down to Burnside Street. A dead trader near the zoo station has a 10mm pistol. After the Steel Bridge toll, news and quests come one at a time.
+- The five Kenton quests are voiced.
+- Rad Donuts has a new sign.
+- Loose pieces on the Morrison Bridge are gone, and the cars in the Vista Ridge tunnel follow their lanes.
+- The laser on the USS Portland carries a RobCo plate.
+- Caravan traders and guards, supply raiders and some others had no clothes or weapons of their own. They do now.
+- A letter from Robert House lies below decks on the USS Portland.
+- The Hawthorne, Steel and collapsed Fremont bridges look much more like the real ones. No fallen highway lies under the Hawthorne any more.
+- Vaults 205, 503, 971 and 1845 have their own numbers on suits and guard armor.
+- The bombs fall between 6:42 and 6:47 AM and the earthquake stops the clocks at 6:55. Notes all over the map agree now.
+- Fewer train poles, Portland names on station boards that had Boston ones, and rusted cars in place of showroom-clean ones.
+- Distant objects share one texture sheet, which should help the frame rate downtown. Not measured yet.
+- The distant view matches the new towers, bridges, streets and stairs.
+- The asset test map has the new models and test rooms for the opening.
 
 **0.7.2**
 
@@ -173,7 +214,7 @@ Looks
 
 ## Install
 
-1. Download both parts from [Releases](../../releases): `RoseCity-0.7.2-part1of2.zip` and `RoseCity-0.7.2-part2of2.zip`.
+1. Download both parts from [Releases](../../releases): `RoseCity-0.8-part1of2.zip` and `RoseCity-0.8-part2of2.zip`.
    Part 1 holds the plugins, models, voices and music. Part 2 holds the textures. With only one of them the mod is broken:
    no part 1, no mod; no part 2, purple or missing surfaces.
 2. Unzip both. They are two ordinary zips, so either order works, and right-click, *Extract All* in Windows is enough.
@@ -181,7 +222,10 @@ Looks
    With a mod manager, install both parts as two mods and enable both. Neither overwrites the other.
 3. Enable the plugins in this order: `RoseCity.esp`, `RoseCity_Slice.esp`, `RoseCity_Radio.esp`,
    `RoseCity_C67.esp`, `RoseCity_Events.esp`.
-   Optional, last: `RoseCity_AssetTest.esp`, a map that shows almost every custom asset.
+   Then `RoseCity_AssetTest.esp` and, last, `RoseCity_NewGame.esp`. These two belong together: the opening is stored in
+   `RoseCity_AssetTest.esp`, next to a map that shows almost every custom asset, and `RoseCity_NewGame.esp` makes New Game play it.
+   **Never enable `RoseCity_NewGame.esp` without `RoseCity_AssetTest.esp`**, or the game can crash at the start.
+   For the base game's own start, leave out `RoseCity_NewGame.esp`, or both.
 4. Optional: the `Optional - main menu` folder in part 1 replaces the main menu video and music. Back up the two vanilla
    files first.
 5. Optional: the `Optional - map icons` folder in part 1 adds train, rose and fountain icons to the map. Copy its contents into
@@ -189,19 +233,27 @@ Looks
    the game's own, made from the current game version. It clashes with mods that replace the same files, such as FallUI Map.
    Not tested in game yet.
 
-**Updating from 0.7.1 or older.** Remove the old version first (the plugins and the `RoseCity` folders), then install both parts.
+**Updating from 0.7.2 or older.** Remove the old version first (the plugins and the `RoseCity` folders), then install both parts.
 Old files left behind can show up as wrong shapes in the distance. Restart the game fully afterwards. A new game is the best way
-to see everything in its right place, because doors, map markers and people have moved since 0.7. A save from before you entered
+to see everything in its right place, because doors, map markers and people have moved since 0.7, and only a new game plays the opening. A save from before you entered
 Rose City should work too. An older Rose City save may load, but this has not been tested: people, doors and markers you already met can
 stay in their old places, and a quest under way may not notice changes. Keep a copy of it, and do not load one made inside Vault 503.
 
-To remove the mod, delete the six plugins and the `RoseCity` folders the zip added. If you used the map icons, also delete
+To remove the mod, delete the seven plugins and the `RoseCity` folders the zip added. If you used the map icons, also delete
 `RoseCity_MapIcons.esp` and, from `Data\Interface`, `Pipboy_MapPage.swf`, `HUDMenu.swf` and `PowerArmorHUDMenu.swf`.
 
 ## Starting
 
-Load any save where you have a Pip-Boy, or start a new game and leave Vault 111. A box asks "Begin Act 1?".
-Yes puts you in Vault 503 under the Oregon Zoo. To skip the box: `setstage RC_SliceStart 10`.
+**New game.** Press New Game and the opening begins. Then you make your character and wake up in Vault 503 under the Oregon Zoo,
+where Act 1 begins. You can't save during the opening. To skip it, type `setstage RC_NewGame 90` in the console. If your controls
+stop working, type `setstage RC_NewGame 95` in the console: it gives them back and the story goes on.
+
+The base game's Sanctuary Hills start does not play in games started this way, so the Commonwealth's main story does not begin in them.
+To get it back, untick `RoseCity_NewGame.esp` before you press New Game. It changes the first step of the base game's first quest, so it clashes
+with other mods that change how a new game starts.
+
+**A save you already have, or the base game's start.** Load a save where you have a Pip-Boy, or leave Vault 111. A box asks
+"Begin Act 1?". Yes puts you in Vault 503. To skip the box: `setstage RC_SliceStart 10`.
 
 ## Console codes
 
@@ -215,6 +267,8 @@ Open the console with `~`. Save before you use any of these.
 | Stuck in geometry | `tcl` to walk through it, `tcl` again to stop |
 | A quest will not move on | `sqs <quest ID>` shows its stages, `setstage <quest ID> <stage>` jumps to one |
 | Lost | `cow RoseCity -2 0` drops you downtown |
+| No controls or a black screen in the opening | `setstage RC_NewGame 95` gives them back, as often as you need |
+| The opening will not move on, or you want to skip it | `setstage RC_NewGame 90` goes to Vault 503 |
 
 ### CLAUDE 6.7 companion
 
@@ -232,7 +286,7 @@ Open the console with `~`. Save before you use any of these.
 Talk to him and he tells a joke, then a menu opens: come with me, wait, trade, dismiss. He takes the companion slot,
 so recruiting him dismisses your current companion. He cannot be killed for good.
 
-### The mountain and Ash Fall
+### World events
 
 | What | Type |
 |---|---|
@@ -242,6 +296,11 @@ so recruiting him dismisses your current companion. He cannot be killed for good
 | Tremors off / on | `setstage RC_EV_Mountain 90` / `91` |
 | Start Ash Fall / light dusting / stop | `setstage RC_EV_AshFall 20` / `25` / `30` |
 | Ash Fall off / on | `setstage RC_EV_AshFall 90` / `91` |
+| Gateway Drift: send a group now / clear them all | `setstage RC_EV_Drift 20` / `30` |
+| Gateway Drift off / on | `setstage RC_EV_Drift 90` / `91` |
+| Horde Night: ring the bells now / call it off | `setstage RC_EV_HordeNight 20` / `30` |
+| Horde Night: lose the town, once the bells have rung | `setstage RC_EV_HordeNight 25` |
+| Horde Night off / on | `setstage RC_EV_HordeNight 90` / `91` |
 
 ### Asset test map
 
@@ -295,6 +354,14 @@ New models since 0.7, in plots on the east side with base-game pieces behind the
 | Pioneer Scouts camp | `cow RCAssetTestWorld 4 6` |
 | Forest Park crack (`tcl` to look in) | `cow RCAssetTestWorld 5 18` |
 | Three Rivers sludge | `cow RCAssetTestWorld 7 14` |
+| Collapsed Fremont Bridge | `cow RCAssetTestWorld 5 22` |
+| Collapsed downtown towers | `cow RCAssetTestWorld 4 23` |
+| Earthquake streets | `cow RCAssetTestWorld 7 23` |
+| Portland station boards | `cow RCAssetTestWorld 8 21` |
+| USS Portland's laser plate, pieces of the opening | `cow RCAssetTestWorld -7 6` |
+| The opening: office (buttons on the west wall) | `coc RCPrewarOffice` |
+| The opening: platform, street and tunnel | `coc RCPrewarStation` |
+| The opening: the tunnel to Vault 503 | `coc RCPrewarTunnel` |
 
 ### Getting around
 
@@ -312,21 +379,21 @@ Outdoors, `cow RoseCity <x> <y>`:
 | Kenton cannery | -3 11 | | The Sleeper dig | 34 -8 |
 | Pill Hill hospital | -7 -8 | | Floyd Center | 1 3 |
 | Atomic Museum | -1 -3 | | Amphitheatre | -10 -1 |
+| Torn street | -6 2 | | Street chasm | -7 -1 |
+| Belmont crack | -1 0 | | Southeast sinkhole | -1 -2 |
 
 Indoors, `coc <cell>`:
 
 `RC_Vault503` `RC_ZooServiceTunnels` `RC_ZooElephantHouse` `RC_RosewoodClinic` `RC_PittockMansion`
-`RC_ShanghaiTunnels` `RC_Int_Powells` `RC_OHSUVaultTecWing` `RC_Int_HillsboroFab` `RC_MtTaborSeismoHut`
+`RC_BeijingTunnels` `RC_Int_Powells` `RC_OHSUVaultTecWing` `RC_Int_HillsboroFab` `RC_MtTaborSeismoHut`
 `RC_Int_Vault971` `RC_Int_BridgeburnerHQ` `RC_BigPinkLobby` `RC_OMSIHall` `RC_USSBlueback`
 `RC_Int_Vault1980` `RC_Int_Vault1859` `RC_Int_Vault205` `RC_Int_VaultAirport` `RC_Int_GatewayHorde`
 `RC_Int_NCRCampHQ` `RC_Int_LoneFirTunnel` `RC_Int_RobertsonTunnel` `RC_Int_RosewoodDrain`
 `RC_Int_SmugglersTunnel` `RC_Int_SleeperDig` `RC_Int_DirectorateBunker` `RC_Int_GeothermalTunnel`
 `RC_Int_TimberlineRelay` `RC_Int_Vault1845` `RC_Int_VistaRidgeTunnel`
 `RC_Int_Vigilant` `RC_Int_Cistern` `RC_Int_FactorsHouse` `RC_Int_RootHall` `RC_Int_K1_Cannery` `RC_Int_K1_SiteK`
-`RC_Int_KellyButte` `RC_Int_PillHillHospital`
+`RC_Int_KellyButte` `RC_Int_PillHillHospital` `RC_Int_FallsPowerhouse` `RC_Int_Leaner` `RC_Int_LowClubs`
 `RC_USSPortlandBelowDecks` `RC_VoodooRadDoughnut` `RC_StarksVacuums` `RC_HollywoodTheatre` `RC_OaksRollerRink`
-
-Some cells keep an old name so that saves still work: `RC_ShanghaiTunnels` is the Beijing Tunnels.
 
 To a person: `player.moveto RC_SliceA_<name>`, for example `player.moveto RC_SliceA_Voll`. If the name is not
 accepted, `help <name> 4` lists what the game knows.
@@ -379,6 +446,7 @@ the next, except The Sleeper, where the last six are the endings.
 | Burn Notice | `RC_SQ_BurnNotice` | 10 11 12 20 30 31 32 90 |
 | Ceasefire | `RC_SQ_Ceasefire` | 10 20 25 40 50 60 90 |
 | Checked Out | `RC_SQ_CheckedOut` | 10 20 30 31 32 35 36 37 45 46 47 50 90 |
+| Context Window | `RC_C67_CW` | 10 20 31 32 33 35 40 50 |
 | Clearcut | `RC_SQ_Clearcut` | 10 30 31 32 33 34 90 |
 | Co-op: Overdue Notices | `RC_Rad_Coop` | radiant job |
 | Compact: Bell Duty | `RC_Rad_Compact` | radiant job |
@@ -401,6 +469,7 @@ the next, except The Sleeper, where the last six are the endings.
 | Good Fences | `RC_SQ_GoodFences` | 10 20 25 30 31 32 90 |
 | Government Property | `RC_SQ_GovProperty` | 10 20 30 40 41 90 |
 | Head Count | `RC_SQ_HeadCount` | 20 21 22 23 25 30 90 |
+| Heads, Boston | `RC_SQ_HeadsBoston` | 5 10 15 16 20 22 23 30 31 35 40 41 50 51 90 |
 | House Calls | `RC_SQ_HouseCalls` | 10 30 35 40 90 |
 | Knight of the Rose | `RC_SQ_KnightOfTheRose` | 10 20 25 30 80 100 |
 | Lahar Drill | `RC_SQ_LaharDrill` | 10 21 22 30 40 90 |
@@ -430,6 +499,7 @@ the next, except The Sleeper, where the last six are the endings.
 | Signal Boost | `RC_SQ_SignalBoost` | 10 20 30 31 32 90 |
 | Site K | `RC_SQ_K1_SiteK` | 10 20 21 22 23 24 25 26 30 35 36 40 50 60 90 91 92 93 94 |
 | Smallest Claim | `RC_SQ_SmallestClaim` | 10 11 12 13 14 15 16 17 50 |
+| Some Assembly Required | `RC_C67_SAR` | 10 11 12 13 14 15 60 100 |
 | Suction | `RC_SQ_Suction` | 10 30 35 40 90 |
 | Taking Root | `RC_SQ_TakingRoot` | 10 20 90 |
 | Tall, Dark and Hairy | `RC_SQ_TallDarkHairy` | 10 15 20 30 31 32 90 |
@@ -475,12 +545,13 @@ slot of `RoseCity.esp`: 01 if it is the first plugin after `Fallout4.esm`, 02 wi
 - The deck of the USS Portland is walked on slightly above where it looks.
 - Distant terrain changes need a full game restart to show, not a reload.
 - Set view distance sliders to max, or distant hills pop.
-- Apart from the White Stag sign, everything new in 0.7.2 has only been checked in the files, not in the game, and much of 0.7 and 0.7.1 has
-  had little play time. Expect rough spots.
+- Almost everything new in 0.8 has only been checked in the files, not in the game, and much of 0.7 has had little play time.
+  Expect rough spots, most of all in the opening.
 - The sharper distant ground has not been measured for frame rate.
-- The 265 lines of the new Kenton quests have subtitles and no voice yet.
 - Most outdoor NPCs do not walk around yet.
-- Only Abner Pike's caravan walks town to town. The others loop near their camp.
+- CLAUDE 6.7's two new quests talk through message boxes with recorded lines. There are no conversations yet.
+- Gateway Drift and Horde Night have not been playtested, and their on-screen text is a draft. To switch them off:
+  `setstage RC_EV_Drift 90` and `setstage RC_EV_HordeNight 90`.
 - Travel encounters off: `setstage RC_SliceWorld 90`. On: `91`. Force one: `20`.
 - If the SPECIAL menu at the start leaves you stuck, see "If you are stuck" above.
 
@@ -498,8 +569,8 @@ slot of `RoseCity.esp`: 01 if it is the first plugin after `Fallout4.esm`, 02 wi
 - Lettering on murals and some signs: Yellowtail font, Apache License 2.0.
 - Other lettering on signs and murals: DejaVu fonts, and Windows fonts baked into pictures. No font files are included.
 - Lettering on the newer signs, floats and packaging, SIL Open Font License: Alfa Slab One, Anton, Archivo Black, Barlow Condensed, Bebas Neue,
-  Bungee, Carlito, Francois One, Liberation, Limelight, Lobster, Pacifico, Patrick Hand, Rye, Saira Stencil One. Apache License
-  2.0: Permanent Marker, Rock Salt.
+  Bungee, Carlito, Chango, Francois One, Liberation, Limelight, Lobster, Oswald, Pacifico, Patrick Hand, Righteous, Rye, Saira Stencil One. Apache License
+  2.0: Permanent Marker, Rock Salt, Special Elite. The opening's title cards and most of its signs use the text font built into Blender (free licence).
 - Main menu music: "Raining Roses in the Fallout", the mod author's own song, made with Suno.
 - Voices: made with [VoiceStudio](https://github.com/debpalash/voicestudio) and the [OmniVoice](https://huggingface.co/k2-fsa/OmniVoice)
   model by Han Zhu and coauthors (CC BY-NC). Synthetic voices made from descriptions, not copies of real people. Non-commercial use only.
